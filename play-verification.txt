@@ -1,0 +1,2 @@
+PASS: exact literal spectra n≤11, 213 constructive witnesses n≤30, and 12134 affine-rule failures across 14 small primes.
+Replay wall 0.517 s, peak 8448 KiB.
